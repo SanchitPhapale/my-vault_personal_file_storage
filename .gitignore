@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets (never commit these)
+.env
+.env.*
+!.env.example
+
+# Backups and exports
+legacy-metadata-backup-*.json
+myvault-metadata-*.json
+*.bak
+
+# Old local data
+vault-data/
+meta.json
+activity.json
+
+# Logs / OS files
+*.log
+.DS_Store
+Thumbs.db

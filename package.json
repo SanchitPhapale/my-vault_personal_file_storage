@@ -1,0 +1,28 @@
+{
+  "name": "myvault",
+  "version": "2.0.0",
+  "description": "MyVault — Your Personal File Space",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "migrate": "node migrate-metadata.js",
+    "test": "node --test tests/test-helpers.js",
+    "test:env": "node tests/test-env.js",
+    "test:services": "node tests/test-services.js",
+    "test:e2e": "node tests/test-e2e.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1116.0",
+    "archiver": "^7.0.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "mongodb": "^6.10.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
