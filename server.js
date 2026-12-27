@@ -34,7 +34,7 @@ const storage = require("./idrive");
 // ============================================================
 const IS_PROD = process.env.NODE_ENV === "production";
 const PORT = parseInt(process.env.PORT || "3000", 10);
-const DEFAULT_PASSWORD = "1234567890";
+const DEFAULT_PASSWORD = "";
 // VITE_VAULT_PASSWORD is the name the older .env.example used; still honoured.
 const VAULT_PASSWORD =
   process.env.VAULT_PASSWORD ||
